@@ -1,0 +1,170 @@
+[
+ {
+  "id": "W1",
+  "channel": "weather",
+  "source": "IMD Delhi",
+  "time": "05:50",
+  "text": "METAR VIDP 300020Z 00000KT 0100 R28/0125 R11R/0150 FG VV001 08/08 Q1018 NOSIG"
+ },
+ {
+  "id": "W2",
+  "channel": "weather",
+  "source": "IMD Delhi",
+  "time": "05:35",
+  "text": "TAF VIDP 292300Z 3000/3106 00000KT 0100 FG VV001 BECMG 3004/3005 0800 BR SCT010 BECMG 3006/3007 3000 HZ NSC"
+ },
+ {
+  "id": "W3",
+  "channel": "airspace",
+  "source": "Delhi ATC flow desk",
+  "time": "05:55",
+  "text": "LVP in force VIDP. CAT IIIB ops only RWY 28 and 11R. ATFM: departures with slots up to 0500Z averaging 45 min late, arrivals in same period metered +20. Operators are reminded that aircraft or crews not CAT III current will not be accepted inbound until RVR recovers to 550 m, best estimate 0500Z."
+ },
+ {
+  "id": "W4",
+  "channel": "airspace",
+  "source": "NOTAM office",
+  "time": "04:40",
+  "text": "A2417/26 NOTAMN Q)VABF/QMRLC/IV/NBO/A/000/999 A)VABB B)2612300630 C)2612300930 E)RWY 09/27 CLSD DUE URGENT SFC REPAIR. RWY 14/32 AVBL. TFC FLOW RESTRICTED, OPR TO EXP AVG 35 MIN DLA ARR AND DEP."
+ },
+ {
+  "id": "W5",
+  "channel": "airspace",
+  "source": "NOTAM office",
+  "time": "04:42",
+  "text": "A2419/26 NOTAMN A)VABB B)2612310630 C)2612310930 E)RWY 14/32 CLSD DUE RUBBER REMOVAL. RWY 09/27 AVBL."
+ },
+ {
+  "id": "W6",
+  "channel": "airspace",
+  "source": "NOTAM office",
+  "time": "03:10",
+  "text": "A1183/26 NOTAMN A)VOBL B)2612292030 C)2612292330 E)TWY K BTN K3 AND K5 CLSD DUE MAINT."
+ },
+ {
+  "id": "W7",
+  "channel": "weather",
+  "source": "IMD Goa",
+  "time": "05:30",
+  "text": "METAR VOGO 300000Z 09006KT 6000 -SHRA FEW018 SCT080 25/23 Q1012 NOSIG"
+ },
+ {
+  "id": "W8",
+  "channel": "weather",
+  "source": "IMD Chennai",
+  "time": "05:30",
+  "text": "TAF VOMM 292300Z 3000/3106 04010KT 6000 SCT020 PROB40 TEMPO 3010/3013 1500 TSRA SCT015CB"
+ },
+ {
+  "id": "M1",
+  "channel": "maintenance",
+  "source": "MCC line desk",
+  "time": "23:50",
+  "text": "VT-MZC night check BLR. Crew reported AUTOLAND warning on last approach, fault repeats on BITE. Deferred per MEL, placarded. Limitation: CAT I only. A/C otherwise serviceable and released. Rectification planned tonight after last sector."
+ },
+ {
+  "id": "M2",
+  "channel": "maintenance",
+  "source": "MAA line station",
+  "time": "05:40",
+  "text": "MZK walkround - fluid weeping from LH MLG retraction actuator, green system. Outside limits, not going anywhere like this. No actuator in MAA stores. BLR has one, loading it on our 0700 ATR. Figure 3 hrs to change plus leak check and paperwork once it's in our hands, so say 1130 if nobody drops it."
+ },
+ {
+  "id": "M3",
+  "channel": "maintenance",
+  "source": "MCC line desk",
+  "time": "22:15",
+  "text": "VT-MZF aft galley coffee maker inop. Deferred cat D. No operational limitation."
+ },
+ {
+  "id": "M4",
+  "channel": "maintenance",
+  "source": "MCC line desk",
+  "time": "02:30",
+  "text": "VT-MZH #3 main wheel worn to limits, changed at BLR. Tech log closed 0225, aircraft serviceable."
+ },
+ {
+  "id": "M5",
+  "channel": "maintenance",
+  "source": "COK line station",
+  "time": "05:05",
+  "text": "MZM APU auto shutdown x2, deferred inop. She'll need a ground air start at every station today, COK and BLR both confirmed ok."
+ },
+ {
+  "id": "O1",
+  "channel": "station",
+  "source": "HYD ramp duty mgr",
+  "time": "05:20",
+  "text": "FYI all carriers - our one serviceable air start unit has gone tech, replacement being trucked in from the other handler, on the ramp by 1400 latest. GPUs and pushback unaffected."
+ },
+ {
+  "id": "K1",
+  "channel": "crew",
+  "source": "Crew training records",
+  "time": "18:05",
+  "text": "Recency report: Capt R. Menon (crew C06) low visibility qualification expired 28 Dec, sim slot confirmed 3 Jan. All other quals valid. No roster action raised."
+ },
+ {
+  "id": "K2",
+  "channel": "crew",
+  "source": "Crew control night desk",
+  "time": "05:55",
+  "text": "FO on C12 rang in with fever, won't make it. No airport standby at MAA today. Got hold of a home reserve FO who can be signed on and ready to push by 1330, not earlier."
+ },
+ {
+  "id": "K3",
+  "channel": "crew",
+  "source": "Crew control night desk",
+  "time": "04:30",
+  "text": "C09 unhappy about hotel transport last night, 20 min wait. Crew signed on normally, wants it logged."
+ },
+ {
+  "id": "K4",
+  "channel": "crew",
+  "source": "Crew planning",
+  "time": "20:40",
+  "text": "C01 asking for a day off swap on 2 Jan with C14. Pending approval."
+ },
+ {
+  "id": "P1",
+  "channel": "cargo",
+  "source": "DEL cargo acceptance",
+  "time": "05:45",
+  "text": "Accepting 1 pc live human organ (liver) for MZ243 to IXC, medical escort travelling. Hospital says it has to be in theatre in Chandigarh by 1300, they've got a green corridor, 35 min from aircraft door."
+ },
+ {
+  "id": "P2",
+  "channel": "station",
+  "source": "DXB partner desk",
+  "time": "05:10",
+  "text": "34 pax off MZ153 are booked onto partner's London departure at 1650 India time, their gate shuts 1625. It's the last London seat availability for two days, holiday period."
+ },
+ {
+  "id": "P3",
+  "channel": "station",
+  "source": "COK airport services",
+  "time": "05:25",
+  "text": "MZ114 has 14 unaccompanied minors, school group returning to BOM. Parents meeting the 1645 arrival. Staff handover needed if anything moves."
+ },
+ {
+  "id": "P4",
+  "channel": "station",
+  "source": "DEL customer services",
+  "time": "05:30",
+  "text": "41 students on MZ142 for a scholarship exam in Kolkata, reporting time at the centre 1430, centre is about 45 min from the airport."
+ },
+ {
+  "id": "P5",
+  "channel": "station",
+  "source": "GOI airport services",
+  "time": "05:35",
+  "text": "Following last night's cancellation of MZ231/232, 64 pax holding in the terminal for HYD incl. 9 for onward MZ213/214 services. Hotel stock in Goa is nil for tonight, New Year."
+ },
+ {
+  "id": "P6",
+  "channel": "station",
+  "source": "SIN airport services",
+  "time": "05:00",
+  "text": "MZ192 is checked in full of families, 22 infants. Note T2 landside only after 2200 local, no lounge access for delayed pax."
+ }
+]

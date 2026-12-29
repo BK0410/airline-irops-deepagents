@@ -1,0 +1,120 @@
+{
+ "note": "Answer key for scoring only. Never given to the agents.",
+ "expected": [
+  {
+   "label": "Delhi fog: departure and arrival flow delays",
+   "any": [
+    {
+     "type": "airport_delay",
+     "target": "DEL",
+     "delay_min": [
+      20,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Delhi accepts CAT III arrivals only until 10:30",
+   "any": [
+    {
+     "type": "cat3_only",
+     "target": "DEL",
+     "end": [
+      600,
+      660
+     ]
+    }
+   ]
+  },
+  {
+   "label": "VT-MZC cannot land in low visibility",
+   "any": [
+    {
+     "type": "cat3_loss",
+     "target": "VT-MZC"
+    }
+   ]
+  },
+  {
+   "label": "Crew C06 not qualified for low visibility",
+   "any": [
+    {
+     "type": "cat3_loss",
+     "target": "C06"
+    }
+   ]
+  },
+  {
+   "label": "Mumbai main runway closed 12:00-15:00",
+   "any": [
+    {
+     "type": "airport_delay",
+     "target": "BOM",
+     "start": [
+      705,
+      735
+     ],
+     "end": [
+      885,
+      915
+     ],
+     "delay_min": [
+      30,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "label": "VT-MZK grounded at Chennai until about 11:30",
+   "any": [
+    {
+     "type": "aircraft_out",
+     "target": "VT-MZK",
+     "end": [
+      660,
+      750
+     ]
+    }
+   ]
+  },
+  {
+   "label": "MZ214 cannot start engines at Hyderabad before 14:00",
+   "any": [
+    {
+     "type": "flight_delay",
+     "target": "MZ214",
+     "delay_min": [
+      40,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Crew C12 short of a first officer until 13:30",
+   "any": [
+    {
+     "type": "crew_out",
+     "target": "C12",
+     "end": [
+      795,
+      825
+     ]
+    }
+   ]
+  }
+ ],
+ "optional": [
+  {
+   "label": "Chennai thunderstorm risk",
+   "any": [
+    {
+     "type": "airport_delay",
+     "target": "MAA"
+    }
+   ]
+  }
+ ]
+}

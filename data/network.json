@@ -1,0 +1,1535 @@
+{
+ "airline": "Meridian Air",
+ "date": "2026-12-30",
+ "now": 370,
+ "airports": {
+  "DEL": {
+   "name": "Delhi",
+   "lat": 28.56,
+   "lon": 77.1
+  },
+  "BOM": {
+   "name": "Mumbai",
+   "lat": 19.09,
+   "lon": 72.87
+  },
+  "BLR": {
+   "name": "Bengaluru",
+   "lat": 13.2,
+   "lon": 77.71
+  },
+  "MAA": {
+   "name": "Chennai",
+   "lat": 12.99,
+   "lon": 80.17
+  },
+  "HYD": {
+   "name": "Hyderabad",
+   "lat": 17.24,
+   "lon": 78.43
+  },
+  "CCU": {
+   "name": "Kolkata",
+   "lat": 22.65,
+   "lon": 88.45
+  },
+  "COK": {
+   "name": "Kochi",
+   "lat": 10.15,
+   "lon": 76.4
+  },
+  "GOI": {
+   "name": "Goa",
+   "lat": 15.38,
+   "lon": 73.83
+  },
+  "PNQ": {
+   "name": "Pune",
+   "lat": 18.58,
+   "lon": 73.92
+  },
+  "AMD": {
+   "name": "Ahmedabad",
+   "lat": 23.07,
+   "lon": 72.63
+  },
+  "JAI": {
+   "name": "Jaipur",
+   "lat": 26.82,
+   "lon": 75.81
+  },
+  "IXC": {
+   "name": "Chandigarh",
+   "lat": 30.67,
+   "lon": 76.79
+  },
+  "LKO": {
+   "name": "Lucknow",
+   "lat": 26.76,
+   "lon": 80.88
+  },
+  "GAU": {
+   "name": "Guwahati",
+   "lat": 26.11,
+   "lon": 91.59
+  },
+  "DXB": {
+   "name": "Dubai",
+   "lat": 25.25,
+   "lon": 55.36
+  },
+  "SIN": {
+   "name": "Singapore",
+   "lat": 1.36,
+   "lon": 103.99
+  }
+ },
+ "aircraft": [
+  {
+   "id": "VT-MZA",
+   "type": "A320neo",
+   "start": "DEL",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZB",
+   "type": "A320neo",
+   "start": "BOM",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZC",
+   "type": "A320neo",
+   "start": "BLR",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZD",
+   "type": "A320neo",
+   "start": "HYD",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZE",
+   "type": "A320neo",
+   "start": "CCU",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZF",
+   "type": "A320neo",
+   "start": "BOM",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZG",
+   "type": "A320neo",
+   "start": "MAA",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZH",
+   "type": "A320neo",
+   "start": "BLR",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZJ",
+   "type": "A320neo",
+   "start": "DEL",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZK",
+   "type": "A320neo",
+   "start": "MAA",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZL",
+   "type": "A320neo",
+   "start": "DEL",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MZM",
+   "type": "A320neo",
+   "start": "COK",
+   "min_turn": 35,
+   "spare": false
+  },
+  {
+   "id": "VT-MRA",
+   "type": "ATR72",
+   "start": "BLR",
+   "min_turn": 25,
+   "spare": false
+  },
+  {
+   "id": "VT-MRB",
+   "type": "ATR72",
+   "start": "HYD",
+   "min_turn": 25,
+   "spare": false
+  },
+  {
+   "id": "VT-MRC",
+   "type": "ATR72",
+   "start": "DEL",
+   "min_turn": 25,
+   "spare": false
+  },
+  {
+   "id": "VT-MZS",
+   "type": "A320neo",
+   "start": "BOM",
+   "min_turn": 35,
+   "spare": true
+  }
+ ],
+ "crews": [
+  {
+   "id": "C01",
+   "type": "A320neo",
+   "base": "DEL"
+  },
+  {
+   "id": "C02",
+   "type": "A320neo",
+   "base": "DEL"
+  },
+  {
+   "id": "C03",
+   "type": "A320neo",
+   "base": "BOM"
+  },
+  {
+   "id": "C04",
+   "type": "A320neo",
+   "base": "BLR"
+  },
+  {
+   "id": "C05",
+   "type": "A320neo",
+   "base": "BLR"
+  },
+  {
+   "id": "C06",
+   "type": "A320neo",
+   "base": "HYD"
+  },
+  {
+   "id": "C07",
+   "type": "A320neo",
+   "base": "HYD"
+  },
+  {
+   "id": "C08",
+   "type": "A320neo",
+   "base": "CCU"
+  },
+  {
+   "id": "C09",
+   "type": "A320neo",
+   "base": "BOM"
+  },
+  {
+   "id": "C10",
+   "type": "A320neo",
+   "base": "BOM"
+  },
+  {
+   "id": "C11",
+   "type": "A320neo",
+   "base": "MAA"
+  },
+  {
+   "id": "C12",
+   "type": "A320neo",
+   "base": "MAA"
+  },
+  {
+   "id": "C13",
+   "type": "A320neo",
+   "base": "BLR"
+  },
+  {
+   "id": "C14",
+   "type": "A320neo",
+   "base": "DEL"
+  },
+  {
+   "id": "C15",
+   "type": "A320neo",
+   "base": "DEL"
+  },
+  {
+   "id": "C16",
+   "type": "A320neo",
+   "base": "MAA"
+  },
+  {
+   "id": "C17",
+   "type": "A320neo",
+   "base": "MAA"
+  },
+  {
+   "id": "C18",
+   "type": "A320neo",
+   "base": "DEL"
+  },
+  {
+   "id": "C19",
+   "type": "A320neo",
+   "base": "DEL"
+  },
+  {
+   "id": "C20",
+   "type": "A320neo",
+   "base": "COK"
+  },
+  {
+   "id": "C21",
+   "type": "ATR72",
+   "base": "BLR"
+  },
+  {
+   "id": "C22",
+   "type": "ATR72",
+   "base": "HYD"
+  },
+  {
+   "id": "C23",
+   "type": "ATR72",
+   "base": "HYD"
+  },
+  {
+   "id": "C24",
+   "type": "ATR72",
+   "base": "DEL"
+  }
+ ],
+ "standby": [
+  {
+   "id": "SB-BOM",
+   "type": "A320neo",
+   "base": "BOM",
+   "available_from": 480
+  },
+  {
+   "id": "SB-DEL",
+   "type": "A320neo",
+   "base": "DEL",
+   "available_from": 540
+  },
+  {
+   "id": "SB-BLR",
+   "type": "A320neo",
+   "base": "BLR",
+   "available_from": 420
+  }
+ ],
+ "flights": [
+  {
+   "id": "MZ101",
+   "tail": "VT-MZA",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "DEL",
+   "dest": "BOM",
+   "std": 410,
+   "sta": 530,
+   "seats": 186,
+   "pax": 149,
+   "intl": false,
+   "crew": "C01",
+   "board_status": "delayed",
+   "board_delay": 30
+  },
+  {
+   "id": "MZ102",
+   "tail": "VT-MZA",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "BOM",
+   "dest": "DEL",
+   "std": 575,
+   "sta": 695,
+   "seats": 186,
+   "pax": 153,
+   "intl": false,
+   "crew": "C01",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ103",
+   "tail": "VT-MZA",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "DEL",
+   "dest": "BLR",
+   "std": 735,
+   "sta": 900,
+   "seats": 186,
+   "pax": 137,
+   "intl": false,
+   "crew": "C02",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ104",
+   "tail": "VT-MZA",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "BLR",
+   "dest": "DEL",
+   "std": 940,
+   "sta": 1105,
+   "seats": 186,
+   "pax": 151,
+   "intl": false,
+   "crew": "C02",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ111",
+   "tail": "VT-MZB",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "BOM",
+   "dest": "DEL",
+   "std": 390,
+   "sta": 510,
+   "seats": 186,
+   "pax": 177,
+   "intl": false,
+   "crew": "C03",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ112",
+   "tail": "VT-MZB",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "DEL",
+   "dest": "BOM",
+   "std": 555,
+   "sta": 675,
+   "seats": 186,
+   "pax": 135,
+   "intl": false,
+   "crew": "C03",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ113",
+   "tail": "VT-MZB",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "BOM",
+   "dest": "COK",
+   "std": 730,
+   "sta": 845,
+   "seats": 186,
+   "pax": 154,
+   "intl": false,
+   "crew": "C03",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ114",
+   "tail": "VT-MZB",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "COK",
+   "dest": "BOM",
+   "std": 890,
+   "sta": 1005,
+   "seats": 186,
+   "pax": 138,
+   "intl": false,
+   "crew": "C03",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ121",
+   "tail": "VT-MZC",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "BLR",
+   "dest": "DEL",
+   "std": 385,
+   "sta": 550,
+   "seats": 186,
+   "pax": 136,
+   "intl": false,
+   "crew": "C04",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ122",
+   "tail": "VT-MZC",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "DEL",
+   "dest": "BLR",
+   "std": 590,
+   "sta": 755,
+   "seats": 186,
+   "pax": 179,
+   "intl": false,
+   "crew": "C04",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ123",
+   "tail": "VT-MZC",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "BLR",
+   "dest": "CCU",
+   "std": 795,
+   "sta": 945,
+   "seats": 186,
+   "pax": 161,
+   "intl": false,
+   "crew": "C05",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ124",
+   "tail": "VT-MZC",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "CCU",
+   "dest": "BLR",
+   "std": 1000,
+   "sta": 1150,
+   "seats": 186,
+   "pax": 136,
+   "intl": false,
+   "crew": "C05",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ131",
+   "tail": "VT-MZD",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "HYD",
+   "dest": "DEL",
+   "std": 420,
+   "sta": 550,
+   "seats": 186,
+   "pax": 136,
+   "intl": false,
+   "crew": "C06",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ132",
+   "tail": "VT-MZD",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "DEL",
+   "dest": "HYD",
+   "std": 595,
+   "sta": 725,
+   "seats": 186,
+   "pax": 147,
+   "intl": false,
+   "crew": "C06",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ133",
+   "tail": "VT-MZD",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "HYD",
+   "dest": "BOM",
+   "std": 770,
+   "sta": 850,
+   "seats": 186,
+   "pax": 160,
+   "intl": false,
+   "crew": "C07",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ134",
+   "tail": "VT-MZD",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "BOM",
+   "dest": "HYD",
+   "std": 900,
+   "sta": 980,
+   "seats": 186,
+   "pax": 161,
+   "intl": false,
+   "crew": "C07",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ141",
+   "tail": "VT-MZE",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "CCU",
+   "dest": "DEL",
+   "std": 400,
+   "sta": 535,
+   "seats": 186,
+   "pax": 138,
+   "intl": false,
+   "crew": "C08",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ142",
+   "tail": "VT-MZE",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "DEL",
+   "dest": "CCU",
+   "std": 580,
+   "sta": 715,
+   "seats": 186,
+   "pax": 151,
+   "intl": false,
+   "crew": "C08",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ143",
+   "tail": "VT-MZE",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "CCU",
+   "dest": "GAU",
+   "std": 755,
+   "sta": 825,
+   "seats": 186,
+   "pax": 161,
+   "intl": false,
+   "crew": "C08",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ144",
+   "tail": "VT-MZE",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "GAU",
+   "dest": "CCU",
+   "std": 870,
+   "sta": 940,
+   "seats": 186,
+   "pax": 157,
+   "intl": false,
+   "crew": "C08",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ151",
+   "tail": "VT-MZF",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "BOM",
+   "dest": "BLR",
+   "std": 430,
+   "sta": 530,
+   "seats": 186,
+   "pax": 171,
+   "intl": false,
+   "crew": "C09",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ152",
+   "tail": "VT-MZF",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "BLR",
+   "dest": "BOM",
+   "std": 585,
+   "sta": 685,
+   "seats": 186,
+   "pax": 162,
+   "intl": false,
+   "crew": "C09",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ153",
+   "tail": "VT-MZF",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "BOM",
+   "dest": "DXB",
+   "std": 740,
+   "sta": 920,
+   "seats": 186,
+   "pax": 151,
+   "intl": true,
+   "crew": "C10",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ154",
+   "tail": "VT-MZF",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "DXB",
+   "dest": "BOM",
+   "std": 980,
+   "sta": 1160,
+   "seats": 186,
+   "pax": 145,
+   "intl": true,
+   "crew": "C10",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ161",
+   "tail": "VT-MZG",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "MAA",
+   "dest": "BOM",
+   "std": 420,
+   "sta": 535,
+   "seats": 186,
+   "pax": 142,
+   "intl": false,
+   "crew": "C11",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ162",
+   "tail": "VT-MZG",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "BOM",
+   "dest": "MAA",
+   "std": 580,
+   "sta": 695,
+   "seats": 186,
+   "pax": 137,
+   "intl": false,
+   "crew": "C13",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ163",
+   "tail": "VT-MZG",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "MAA",
+   "dest": "DEL",
+   "std": 745,
+   "sta": 915,
+   "seats": 186,
+   "pax": 159,
+   "intl": false,
+   "crew": "C12",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ164",
+   "tail": "VT-MZG",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "DEL",
+   "dest": "MAA",
+   "std": 965,
+   "sta": 1135,
+   "seats": 186,
+   "pax": 169,
+   "intl": false,
+   "crew": "C12",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ171",
+   "tail": "VT-MZH",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "BLR",
+   "dest": "BOM",
+   "std": 450,
+   "sta": 550,
+   "seats": 186,
+   "pax": 163,
+   "intl": false,
+   "crew": "C13",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ172",
+   "tail": "VT-MZH",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "BOM",
+   "dest": "GOI",
+   "std": 590,
+   "sta": 655,
+   "seats": 186,
+   "pax": 139,
+   "intl": false,
+   "crew": "C11",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ173",
+   "tail": "VT-MZH",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "GOI",
+   "dest": "BOM",
+   "std": 710,
+   "sta": 775,
+   "seats": 186,
+   "pax": 141,
+   "intl": false,
+   "crew": "C11",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ174",
+   "tail": "VT-MZH",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "BOM",
+   "dest": "BLR",
+   "std": 825,
+   "sta": 925,
+   "seats": 186,
+   "pax": 141,
+   "intl": false,
+   "crew": "C11",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ181",
+   "tail": "VT-MZJ",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "DEL",
+   "dest": "GAU",
+   "std": 580,
+   "sta": 725,
+   "seats": 186,
+   "pax": 154,
+   "intl": false,
+   "crew": "C14",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ182",
+   "tail": "VT-MZJ",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "GAU",
+   "dest": "DEL",
+   "std": 765,
+   "sta": 910,
+   "seats": 186,
+   "pax": 170,
+   "intl": false,
+   "crew": "C14",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ183",
+   "tail": "VT-MZJ",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "DEL",
+   "dest": "AMD",
+   "std": 960,
+   "sta": 1050,
+   "seats": 186,
+   "pax": 150,
+   "intl": false,
+   "crew": "C15",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ184",
+   "tail": "VT-MZJ",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "AMD",
+   "dest": "DEL",
+   "std": 1100,
+   "sta": 1190,
+   "seats": 186,
+   "pax": 162,
+   "intl": false,
+   "crew": "C15",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ191",
+   "tail": "VT-MZK",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "MAA",
+   "dest": "SIN",
+   "std": 495,
+   "sta": 750,
+   "seats": 186,
+   "pax": 137,
+   "intl": true,
+   "crew": "C16",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ192",
+   "tail": "VT-MZK",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "SIN",
+   "dest": "MAA",
+   "std": 810,
+   "sta": 1065,
+   "seats": 186,
+   "pax": 138,
+   "intl": true,
+   "crew": "C16",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ193",
+   "tail": "VT-MZK",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "MAA",
+   "dest": "HYD",
+   "std": 1125,
+   "sta": 1200,
+   "seats": 186,
+   "pax": 146,
+   "intl": false,
+   "crew": "C17",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ194",
+   "tail": "VT-MZK",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "HYD",
+   "dest": "MAA",
+   "std": 1240,
+   "sta": 1315,
+   "seats": 186,
+   "pax": 136,
+   "intl": false,
+   "crew": "C17",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ201",
+   "tail": "VT-MZL",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "DEL",
+   "dest": "DXB",
+   "std": 675,
+   "sta": 875,
+   "seats": 186,
+   "pax": 165,
+   "intl": true,
+   "crew": "C18",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ202",
+   "tail": "VT-MZL",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "DXB",
+   "dest": "DEL",
+   "std": 935,
+   "sta": 1135,
+   "seats": 186,
+   "pax": 181,
+   "intl": true,
+   "crew": "C18",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ203",
+   "tail": "VT-MZL",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "DEL",
+   "dest": "LKO",
+   "std": 1195,
+   "sta": 1260,
+   "seats": 186,
+   "pax": 173,
+   "intl": false,
+   "crew": "C19",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ204",
+   "tail": "VT-MZL",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "LKO",
+   "dest": "DEL",
+   "std": 1310,
+   "sta": 1375,
+   "seats": 186,
+   "pax": 168,
+   "intl": false,
+   "crew": "C19",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ211",
+   "tail": "VT-MZM",
+   "type": "A320neo",
+   "leg": 1,
+   "origin": "COK",
+   "dest": "BLR",
+   "std": 440,
+   "sta": 500,
+   "seats": 186,
+   "pax": 135,
+   "intl": false,
+   "crew": "C20",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ212",
+   "tail": "VT-MZM",
+   "type": "A320neo",
+   "leg": 2,
+   "origin": "BLR",
+   "dest": "COK",
+   "std": 555,
+   "sta": 615,
+   "seats": 186,
+   "pax": 151,
+   "intl": false,
+   "crew": "C20",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ213",
+   "tail": "VT-MZM",
+   "type": "A320neo",
+   "leg": 3,
+   "origin": "COK",
+   "dest": "HYD",
+   "std": 655,
+   "sta": 750,
+   "seats": 186,
+   "pax": 157,
+   "intl": false,
+   "crew": "C20",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ214",
+   "tail": "VT-MZM",
+   "type": "A320neo",
+   "leg": 4,
+   "origin": "HYD",
+   "dest": "COK",
+   "std": 795,
+   "sta": 890,
+   "seats": 186,
+   "pax": 171,
+   "intl": false,
+   "crew": "C20",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ221",
+   "tail": "VT-MRA",
+   "type": "ATR72",
+   "leg": 1,
+   "origin": "BLR",
+   "dest": "MAA",
+   "std": 420,
+   "sta": 480,
+   "seats": 72,
+   "pax": 65,
+   "intl": false,
+   "crew": "C21",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ222",
+   "tail": "VT-MRA",
+   "type": "ATR72",
+   "leg": 2,
+   "origin": "MAA",
+   "dest": "BLR",
+   "std": 510,
+   "sta": 570,
+   "seats": 72,
+   "pax": 59,
+   "intl": false,
+   "crew": "C21",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ223",
+   "tail": "VT-MRA",
+   "type": "ATR72",
+   "leg": 3,
+   "origin": "BLR",
+   "dest": "MAA",
+   "std": 600,
+   "sta": 660,
+   "seats": 72,
+   "pax": 53,
+   "intl": false,
+   "crew": "C21",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ224",
+   "tail": "VT-MRA",
+   "type": "ATR72",
+   "leg": 4,
+   "origin": "MAA",
+   "dest": "BLR",
+   "std": 690,
+   "sta": 750,
+   "seats": 72,
+   "pax": 59,
+   "intl": false,
+   "crew": "C21",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ225",
+   "tail": "VT-MRA",
+   "type": "ATR72",
+   "leg": 5,
+   "origin": "BLR",
+   "dest": "COK",
+   "std": 780,
+   "sta": 855,
+   "seats": 72,
+   "pax": 68,
+   "intl": false,
+   "crew": "C21",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ226",
+   "tail": "VT-MRA",
+   "type": "ATR72",
+   "leg": 6,
+   "origin": "COK",
+   "dest": "BLR",
+   "std": 885,
+   "sta": 960,
+   "seats": 72,
+   "pax": 68,
+   "intl": false,
+   "crew": "C21",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ231",
+   "tail": "VT-MRB",
+   "type": "ATR72",
+   "leg": 1,
+   "origin": "HYD",
+   "dest": "GOI",
+   "std": 435,
+   "sta": 530,
+   "seats": 72,
+   "pax": 65,
+   "intl": false,
+   "crew": "C22",
+   "board_status": "cancelled",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ232",
+   "tail": "VT-MRB",
+   "type": "ATR72",
+   "leg": 2,
+   "origin": "GOI",
+   "dest": "HYD",
+   "std": 560,
+   "sta": 655,
+   "seats": 72,
+   "pax": 64,
+   "intl": false,
+   "crew": "C22",
+   "board_status": "cancelled",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ233",
+   "tail": "VT-MRB",
+   "type": "ATR72",
+   "leg": 3,
+   "origin": "HYD",
+   "dest": "PNQ",
+   "std": 685,
+   "sta": 775,
+   "seats": 72,
+   "pax": 69,
+   "intl": false,
+   "crew": "C22",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ234",
+   "tail": "VT-MRB",
+   "type": "ATR72",
+   "leg": 4,
+   "origin": "PNQ",
+   "dest": "HYD",
+   "std": 800,
+   "sta": 890,
+   "seats": 72,
+   "pax": 53,
+   "intl": false,
+   "crew": "C22",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ235",
+   "tail": "VT-MRB",
+   "type": "ATR72",
+   "leg": 5,
+   "origin": "HYD",
+   "dest": "MAA",
+   "std": 915,
+   "sta": 1010,
+   "seats": 72,
+   "pax": 56,
+   "intl": false,
+   "crew": "C23",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ236",
+   "tail": "VT-MRB",
+   "type": "ATR72",
+   "leg": 6,
+   "origin": "MAA",
+   "dest": "HYD",
+   "std": 1035,
+   "sta": 1130,
+   "seats": 72,
+   "pax": 52,
+   "intl": false,
+   "crew": "C23",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ241",
+   "tail": "VT-MRC",
+   "type": "ATR72",
+   "leg": 1,
+   "origin": "DEL",
+   "dest": "JAI",
+   "std": 500,
+   "sta": 555,
+   "seats": 72,
+   "pax": 55,
+   "intl": false,
+   "crew": "C24",
+   "board_status": "delayed",
+   "board_delay": 20
+  },
+  {
+   "id": "MZ242",
+   "tail": "VT-MRC",
+   "type": "ATR72",
+   "leg": 2,
+   "origin": "JAI",
+   "dest": "DEL",
+   "std": 585,
+   "sta": 640,
+   "seats": 72,
+   "pax": 51,
+   "intl": false,
+   "crew": "C24",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ243",
+   "tail": "VT-MRC",
+   "type": "ATR72",
+   "leg": 3,
+   "origin": "DEL",
+   "dest": "IXC",
+   "std": 670,
+   "sta": 730,
+   "seats": 72,
+   "pax": 61,
+   "intl": false,
+   "crew": "C24",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ244",
+   "tail": "VT-MRC",
+   "type": "ATR72",
+   "leg": 4,
+   "origin": "IXC",
+   "dest": "DEL",
+   "std": 765,
+   "sta": 825,
+   "seats": 72,
+   "pax": 62,
+   "intl": false,
+   "crew": "C24",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ245",
+   "tail": "VT-MRC",
+   "type": "ATR72",
+   "leg": 5,
+   "origin": "DEL",
+   "dest": "JAI",
+   "std": 850,
+   "sta": 905,
+   "seats": 72,
+   "pax": 64,
+   "intl": false,
+   "crew": "C24",
+   "board_status": "on_time",
+   "board_delay": 0
+  },
+  {
+   "id": "MZ246",
+   "tail": "VT-MRC",
+   "type": "ATR72",
+   "leg": 6,
+   "origin": "JAI",
+   "dest": "DEL",
+   "std": 940,
+   "sta": 995,
+   "seats": 72,
+   "pax": 69,
+   "intl": false,
+   "crew": "C24",
+   "board_status": "on_time",
+   "board_delay": 0
+  }
+ ],
+ "connections": [
+  {
+   "from": "MZ101",
+   "to": "MZ172",
+   "pax": 20,
+   "mct": 45
+  },
+  {
+   "from": "MZ104",
+   "to": "MZ203",
+   "pax": 15,
+   "mct": 45
+  },
+  {
+   "from": "MZ111",
+   "to": "MZ122",
+   "pax": 18,
+   "mct": 45
+  },
+  {
+   "from": "MZ111",
+   "to": "MZ142",
+   "pax": 5,
+   "mct": 45
+  },
+  {
+   "from": "MZ112",
+   "to": "MZ174",
+   "pax": 6,
+   "mct": 45
+  },
+  {
+   "from": "MZ121",
+   "to": "MZ132",
+   "pax": 4,
+   "mct": 45
+  },
+  {
+   "from": "MZ121",
+   "to": "MZ201",
+   "pax": 21,
+   "mct": 75
+  },
+  {
+   "from": "MZ121",
+   "to": "MZ243",
+   "pax": 6,
+   "mct": 45
+  },
+  {
+   "from": "MZ131",
+   "to": "MZ243",
+   "pax": 5,
+   "mct": 45
+  },
+  {
+   "from": "MZ141",
+   "to": "MZ122",
+   "pax": 7,
+   "mct": 45
+  },
+  {
+   "from": "MZ141",
+   "to": "MZ201",
+   "pax": 18,
+   "mct": 75
+  },
+  {
+   "from": "MZ141",
+   "to": "MZ243",
+   "pax": 18,
+   "mct": 45
+  },
+  {
+   "from": "MZ151",
+   "to": "MZ223",
+   "pax": 18,
+   "mct": 45
+  },
+  {
+   "from": "MZ152",
+   "to": "MZ113",
+   "pax": 7,
+   "mct": 45
+  },
+  {
+   "from": "MZ161",
+   "to": "MZ172",
+   "pax": 13,
+   "mct": 45
+  },
+  {
+   "from": "MZ173",
+   "to": "MZ134",
+   "pax": 8,
+   "mct": 45
+  },
+  {
+   "from": "MZ181",
+   "to": "MZ144",
+   "pax": 9,
+   "mct": 45
+  },
+  {
+   "from": "MZ201",
+   "to": "MZ154",
+   "pax": 7,
+   "mct": 75
+  },
+  {
+   "from": "MZ224",
+   "to": "MZ123",
+   "pax": 5,
+   "mct": 45
+  },
+  {
+   "from": "MZ232",
+   "to": "MZ214",
+   "pax": 14,
+   "mct": 45
+  },
+  {
+   "from": "MZ244",
+   "to": "MZ164",
+   "pax": 10,
+   "mct": 45
+  },
+  {
+   "from": "MZ244",
+   "to": "MZ183",
+   "pax": 19,
+   "mct": 45
+  }
+ ]
+}

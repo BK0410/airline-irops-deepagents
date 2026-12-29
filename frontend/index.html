@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Air disruption desk</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%2314232b'/><path d='M3 11 13 5' stroke='%23ee8f4e' stroke-width='2.5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&family=B612+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><strong>Meridian Air</strong> disruption desk</div>
+  <div class="clock"><span id="clock">06:10</span> IST, Wed 30 Dec 2026</div>
+  <div class="actions">
+    <button id="tour" class="ghost-btn">Show me around</button>
+    <select id="recordings" aria-label="Open a recorded run"><option value="">Recorded runs</option></select>
+    <button id="run" class="primary">Analyse the day</button>
+  </div>
+</header>
+<div id="notice" role="status" hidden></div>
+
+<section class="lede">
+  <h1 id="headline"></h1>
+  <p id="situation"></p>
+  <dl id="figures"></dl>
+</section>
+
+<main>
+  <div class="left">
+    <section class="panel">
+      <div class="panel-head">
+        <h2 id="chart-title">Today by aircraft</h2>
+        <div class="legend" aria-hidden="true">
+          <span><i class="k ontime"></i>On time</span><span><i class="k d1"></i>15–44 min late</span><span><i class="k d2"></i>45–89</span><span><i class="k d3"></i>90+</span>
+          <span><i class="k stop">!</i>Crew over limit or cannot fly</span><span><i class="k cancelled"></i>Cancelled</span>
+        </div>
+      </div>
+      <div id="chart"></div>
+      <div id="chart-foot"></div>
+    </section>
+    <section id="priorities-section" hidden>
+      <h2>Decisions for the duty manager</h2>
+      <p class="sub">Ranked by consequence. The agents tested the options; a person chooses.</p>
+      <div id="priorities"></div>
+    </section>
+    <section id="findings-section" hidden>
+      <h2>What the specialists found</h2>
+      <div id="findings"></div>
+    </section>
+    <section id="disruptions-section" hidden>
+      <h2>Root problems, and the messages behind them</h2>
+      <div id="disruptions"></div>
+      <div id="score"></div>
+    </section>
+  </div>
+  <aside>
+    <nav role="tablist">
+      <button role="tab" data-tab="agents" aria-selected="true">Agents</button>
+      <button role="tab" data-tab="messages" aria-selected="false">Messages</button>
+      <button role="tab" data-tab="flight" aria-selected="false">Flight</button>
+    </nav>
+    <div id="tab-agents" class="tab"><div id="team"></div><h3>Activity</h3><ol id="log" aria-live="polite"></ol></div>
+    <div id="tab-messages" class="tab" hidden></div>
+    <div id="tab-flight" class="tab" hidden></div>
+    <form id="composer">
+      <div class="modes">
+        <label><input type="radio" name="kind" value="signal" checked> Report something new</label>
+        <label><input type="radio" name="kind" value="question"> Ask the agents</label>
+      </div>
+      <textarea id="text" rows="3" aria-label="Message to the agents"></textarea>
+      <div class="row"><button type="button" id="example" class="link">Use an example</button><button class="primary" id="send">Send</button></div>
+      <p id="composer-note"></p>
+    </form>
+  </aside>
+</main>
+<div id="tip" hidden></div>
+<div id="guide" role="dialog" aria-labelledby="guide-title" hidden>
+  <p id="guide-count"></p><h3 id="guide-title"></h3><p id="guide-text"></p>
+  <div class="row"><button id="guide-close" class="link">End the tour</button><span><button id="guide-back" class="link">Back</button> <button id="guide-next" class="primary">Next</button></span></div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
